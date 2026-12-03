@@ -466,6 +466,7 @@ class TerminalViewState extends State<TerminalView> {
           backgroundOpacity: widget.backgroundOpacity,
           textStyle: widget.textStyle,
           textScaler: widget.textScaler ?? MediaQuery.textScalerOf(context),
+          devicePixelRatio: MediaQuery.devicePixelRatioOf(context),
           theme: widget.theme,
           focusNode: _focusNode,
           cursorType: widget.cursorType,
@@ -989,6 +990,7 @@ class _TerminalView extends LeafRenderObjectWidget {
     required this.backgroundOpacity,
     required this.textStyle,
     required this.textScaler,
+    required this.devicePixelRatio,
     required this.theme,
     required this.focusNode,
     required this.cursorType,
@@ -1015,6 +1017,8 @@ class _TerminalView extends LeafRenderObjectWidget {
   final TerminalStyle textStyle;
 
   final TextScaler textScaler;
+
+  final double devicePixelRatio;
 
   final TerminalTheme theme;
 
@@ -1045,6 +1049,7 @@ class _TerminalView extends LeafRenderObjectWidget {
       backgroundOpacity: backgroundOpacity,
       textStyle: textStyle,
       textScaler: textScaler,
+      devicePixelRatio: devicePixelRatio,
       theme: theme,
       focusNode: focusNode,
       cursorType: cursorType,
@@ -1068,6 +1073,7 @@ class _TerminalView extends LeafRenderObjectWidget {
       ..backgroundOpacity = backgroundOpacity
       ..textStyle = textStyle
       ..textScaler = textScaler
+      ..devicePixelRatio = devicePixelRatio
       ..theme = theme
       ..focusNode = focusNode
       ..cursorType = cursorType

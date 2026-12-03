@@ -1,3 +1,10 @@
+## Unreleased
+
+* Add `TerminalStyle.boxDrawingWeight`, the width of light box-drawing lines
+  as a fraction of the font size. Set it to the font's own stroke to draw
+  `─`, `│` and their kin as thin as the font would, still whole from cell to
+  cell. Heavy lines draw twice as wide. Left unset, the lines draw as before.
+
 ## [5.5.0] - 2026-11-20
 
 * **Behavior change:** `TerminalView` no longer answers OSC 52 clipboard
